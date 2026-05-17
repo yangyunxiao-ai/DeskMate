@@ -1,0 +1,23 @@
+﻿@
+build/
+
+dist/
+
+__pycache__/
+*.pyc
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+*.lnk
+
+# Logs
+*.log
+
