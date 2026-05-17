@@ -1,40 +1,40 @@
-# DeskMate - HermePet 桌面小鹰
+# DeskPanda - 桌面大熊猫五星红旗版
 
-四形态像素桌宠，支持形态切换（按 `T` 键），适合 Windows/Linux/macOS。
+> 桌面飘扬的五星红旗，桌面小鹰 HermesPet 变体
 
-## 🦅 形态
+## 🇨🇳 形态
 
-| 形态 | 名称 | 快捷键 |
-|------|------|--------|
-| 1 | 可爱鹦鹉 | T |
-| 2 | 贪吃蛇 | T |
-| 3 | 太极（阴阳） | T |
-| 4 | 五星红旗 | T |
+| 形态 | 名称 | 说明 |
+|------|------|------|
+| 🇇�🇳 | 五星红旗 | 3:2 规范比例，42×28 格子，672×448 像素 |
 
 ## 🚀 运行
 
 ```bash
-python hermes_pet_full.py
+python desk_panda.py
 ```
 
 ## 📦 打包
 
 ```bash
 pip install pyinstaller
-pyinstaller hermes_pet_full.spec
+pyinstaller --noconfirm --onefile --windowed --name "DeskPanda" desk_panda.py
 ```
 
-生成 `dist/hermes_pet_full.exe`。
+生成 `dist/DeskPanda.exe`。
 
 ## 项目结构
 
 ```
 DeskMate/
-├── hermes_pet_full.py   # 主程序（含四形态像素帧）
-├── hermes_pet_full.spec # PyInstaller 打包配置
+├── desk_panda.py      # 主程序（五星红旗版）
+├── hermes_pet_full.py  # 原版四形态（鹦鹉/贪吃蛇/太极/红旗）
+├── hermes_pet_full.py.bak  # 原版备份
+├── hermes_pet_full.spec
 └── README.md
 ```
 
 ## 版本
 
-- **v6.1** (2026-05-17) — 初始发布，四形态像素桌宠
+- **v6.1** (2026-05-17) — DeskPanda 五星红旗版，仅保留五星红旗形态
+- **v6.1** (2026-05-17) — HermesPet 桌面小鹰四形态（鹦鹉/贪吃蛇/太极/五星红旗）
